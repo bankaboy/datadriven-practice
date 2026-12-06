@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/peak_gull_7219), committed
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-11-15 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-11-15 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-11-15 |
-| [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Medium | 2026-11-14 |
+| [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-11-14 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-11-14 |
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-11-14 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-11-13 |
