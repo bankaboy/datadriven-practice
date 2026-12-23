@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/peak_gull_7219), committed
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-11-15 |
 | [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-11-14 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-11-14 |
-| [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-11-14 |
+| [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-11-14 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-11-13 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-11-13 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-06-24 |
