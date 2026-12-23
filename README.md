@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/peak_gull_7219), committed
 | [The Inner Circle](./practice/sql/the-inner-circle) | SQL | Easy | 2026-11-15 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-11-15 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-11-15 |
-| [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-11-15 |
+| [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-11-15 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-11-15 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-11-14 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-14 |
