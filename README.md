@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/peak_gull_7219), committed
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-11-14 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-11-14 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-11-13 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-11-13 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-13 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-06-24 |
 
 <!-- datadriven:index:end -->
